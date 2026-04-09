@@ -67,7 +67,7 @@ def move(commands, start_x, start_y, forbidden_zones):
     command_index = 0
     
     for cmd in commands:
-        command_index = command_index + 1
+        command_index += 1
         if cmd[0] == "B":
             if int(cmd[1]) > len(commands[:command_index]):
                 sys.exit("Нельзя отменять несуществующие команды")
